@@ -61,7 +61,7 @@ fun MenuScreen(onDrinkClick: (Drink) -> Unit) {
                                     shape = MaterialTheme.shapes.small,
                                 ) {
                                     Text(
-                                        "Popular",
+                                        "Favorite",
                                         Modifier.padding(horizontal = 8.dp, vertical = 2.dp),
                                         style = MaterialTheme.typography.labelSmall,
                                     )

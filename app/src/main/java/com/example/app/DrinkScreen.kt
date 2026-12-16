@@ -76,7 +76,16 @@ fun DrinkScreen(drink: Drink, onBack: () -> Unit, onAdd: (Drink, Size) -> Unit) 
                     }
                 }
             }
-            Button(onClick = { onAdd(drink, size) }, modifier = Modifier.fillMaxWidth()) {
+            Button(
+                onClick = {
+                    android.util.Log.i("CornerCoffee", "Adding " + drink.name + " to the order")
+                    if (drink.name == "Espresso") {
+                        throw IllegalStateException("Espresso is out of stock")
+                    }
+                    onAdd(drink, size)
+                },
+                modifier = Modifier.fillMaxWidth(),
+            ) {
                 Text("Add to order · ${formatPrice(drink.priceFor(size))}")
             }
         }

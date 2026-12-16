@@ -27,7 +27,7 @@ val drinks = listOf(
     Drink(
         id = "espresso",
         name = "Espresso",
-        description = "A short, intense shot. Ask for a double.",
+        description = "A short, intense shot with a hazelnut crema.",
         price = 280,
         picture = R.drawable.drink_espresso,
     ),

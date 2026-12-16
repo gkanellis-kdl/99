@@ -37,7 +37,7 @@ fun MenuScreen(onDrinkClick: (Drink) -> Unit) {
                     Column {
                         Text(stringResource(R.string.app_name))
                         Text(
-                            "What would you like today?",
+                            "What are you in the mood for?",
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             style = MaterialTheme.typography.bodyMedium,
                         )

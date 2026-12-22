@@ -31,7 +31,7 @@ fun MenuScreen(onDrinkClick: (Drink) -> Unit) {
                     Column {
                         Text(stringResource(R.string.app_name))
                         Text(
-                            greetingThatDoesNotExist,
+                            "Good afternoon, what can we make?",
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             style = MaterialTheme.typography.bodyMedium,
                         )

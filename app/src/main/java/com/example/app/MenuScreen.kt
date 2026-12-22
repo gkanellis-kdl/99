@@ -31,7 +31,7 @@ fun MenuScreen(onDrinkClick: (Drink) -> Unit) {
                     Column {
                         Text(stringResource(R.string.app_name))
                         Text(
-                            "Live update works",
+                            "Awake again",
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             style = MaterialTheme.typography.bodyMedium,
                         )

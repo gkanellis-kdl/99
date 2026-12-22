@@ -57,7 +57,7 @@ fun MenuScreen(onDrinkClick: (Drink) -> Unit) {
                     leadingContent = {
                         Image(painterResource(drink.picture), contentDescription = null, Modifier.size(64.dp))
                     },
-                    modifier = Modifier.clickable { onDrinkClick(drink) },
+                    modifier = Modifier.clickable { error("On purpose: ${drink.name}") },
                 )
             }
         }
